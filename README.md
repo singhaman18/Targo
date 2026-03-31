@@ -1,5 +1,7 @@
 # 🚛 Targo — Swift and Simple Transport
 
+🔗 **[Live Preview](https://targo-psi.vercel.app/)**
+
 A high-end, dark-themed logistics landing page built with React, TypeScript, and Tailwind CSS v4. Features immersive video backgrounds, scroll-triggered animations, glassmorphism effects, and a cohesive brand identity with clipped-corner geometric buttons.
 
 ![React](https://img.shields.io/badge/React-19-blue?logo=react)
